@@ -1,0 +1,40 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local workspace data (WorkBuddy), not part of the project
+/.workbuddy/
+
+# 本机无 root 时解包的系统库与 cargo 配置（含绝对路径，不能入库）
+/.deps/
+/.cargo/config.toml
+
+# Local credentials / env files
+.env
+.env.*
+!.env.example
+
+# Incomplete downloads
+*.part

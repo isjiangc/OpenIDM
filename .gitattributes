@@ -1,0 +1,11 @@
+# Keep source files consistent on every platform
+* text=auto eol=lf
+
+# Binary assets (never diffed or converted)
+*.png binary
+*.ico binary
+*.icns binary
+*.exe binary
+*.dll binary
+*.zip binary
+*.pdf binary
